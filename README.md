@@ -6,6 +6,9 @@ A full-stack AI food-ordering platform built for the **Twiggy Genie** brief:
 3. **Genie Web Agent** — React + Vite + Tailwind app with streaming SSE replies, expandable MCP tool-call traces, live cart panel, live SSE order tracking, preference memory, Hinglish support, voice ordering, weather/time suggestions, and shareable group orders.
 
 ---
+## LIVE AT : 
+https://twiggy-genie-ljog.onrender.com/
+
 
 ## Quick Start
 
