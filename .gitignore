@@ -7,5 +7,6 @@ data/*.sqlite-shm
 data/*.sqlite-wal
 .env
 *.log
+*.tsbuildinfo
 .DS_Store
 Thumbs.db
